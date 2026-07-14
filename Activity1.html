@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter App</title>
+
+    <style>
+        body{
+            background-color: lightyellow;
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+
+        h1{
+            color: blue;
+        }
+
+        #num{
+            font-size: 60px;
+            margin: 20px;
+            color: green;
+        }
+
+        button{
+            padding: 10px;
+            margin: 5px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Counter App</h1>
+
+    <p id="num">0</p>
+
+    <button onclick="add()">+</button>
+    <button onclick="sub()">-</button>
+    <button onclick="again()">Reset</button>
+
+    <script>
+
+        var a = 0;
+
+        function add(){
+            a = a + 1;
+            document.getElementById("num").innerHTML = a;
+        }
+
+        function sub(){
+            a = a - 1;
+            document.getElementById("num").innerHTML = a;
+        }
+
+        function again(){
+            a = 0;
+            document.getElementById("num").innerHTML = a;
+        }
+
+    </script>
+
+</body>
+</html>
